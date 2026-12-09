@@ -1,0 +1,13 @@
+fastapi
+uvicorn[standard]
+langgraph
+sqlalchemy
+pydantic
+requests
+beautifulsoup4
+ddgs
+reportlab
+python-docx
+python-dotenv
+pytest
+httpx

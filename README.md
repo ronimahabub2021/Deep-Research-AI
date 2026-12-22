@@ -64,8 +64,8 @@ Then set at least `OPENROUTER_API_KEY` in `.env` (free key from https://openrout
 | `OPENROUTER_API_KEY` | Yes | — | LLM calls via OpenRouter |
 | `OPENROUTER_MODEL` | No | `meta-llama/llama-3.3-70b-instruct:free` | Any OpenRouter model id |
 | `CONTACT_EMAIL` | No | `research@example.com` | Polite-pool contact for OpenAlex/Crossref |
-| `DATABASE_URL` | No | `sqlite:///./research.db` | SQLAlchemy database URL |
-| `NEXT_PUBLIC_API_BASE` | No | `http://localhost:8000` | Backend URL used by the frontend |
+| `DATABASE_URL` | No | `sqlite:///./deep_research.db` | SQLAlchemy database URL |
+| `NEXT_PUBLIC_API_URL` | No | `http://localhost:8000` | Backend URL used by the frontend |
 
 ### 2. Run — Windows (one click)
 
